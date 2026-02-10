@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: springdynatrace-api
+server:
+  port: 8080
